@@ -257,6 +257,8 @@ h2{
 }
 
 /* ---------- card whatsapp button ---------- */
+.on-light .card.wcard{display:flex;flex-direction:column}
+.on-light .card.wcard .card-wa{margin-top:auto}
 .card-wa{
   margin-top:18px;padding:13px 20px;font-size:.9rem;gap:9px;align-self:flex-start;
   box-shadow:0 10px 26px rgba(0,180,216,.26), inset 0 -2px 0 rgba(0,0,0,.12);
