@@ -23,3 +23,45 @@
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
   items.forEach(function (el) { io.observe(el); });
 })();
+
+(function () {
+  var v = document.getElementById('reelVideo');
+  if (!v) return;
+  var btn = document.getElementById('reelSound');
+  var src = v.getAttribute('data-src');
+  var started = false;
+
+  function start() {
+    if (started || !src) return;
+    started = true;
+    v.src = src;
+    v.load();
+    var p = v.play();
+    if (p && p.catch) p.catch(function () {});
+  }
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { start(); io.disconnect(); }
+      });
+    }, { rootMargin: '250px 0px', threshold: 0.1 });
+    io.observe(v);
+  } else {
+    start();
+  }
+
+  if (btn) {
+    btn.addEventListener('click', function () {
+      start();
+      var willUnmute = v.muted;
+      v.muted = !willUnmute;
+      if (willUnmute) {
+        var p = v.play();
+        if (p && p.catch) p.catch(function () {});
+      }
+      btn.setAttribute('aria-pressed', willUnmute ? 'true' : 'false');
+      btn.setAttribute('aria-label', willUnmute ? 'كتم الصوت' : 'تشغيل الصوت');
+    });
+  }
+})();
