@@ -228,6 +228,34 @@ h2{
 .on-light .card .ico{background:rgba(0,180,216,.1);border-color:rgba(0,180,216,.3)}
 .on-light .card .ico svg{color:#0090AE}
 
+/* ---------- numbers strip ---------- */
+.strip{
+  background:linear-gradient(180deg,var(--deep-3) 0%,var(--deep) 100%);
+  border-top:1px solid rgba(0,180,216,.20);
+  border-bottom:1px solid var(--line);
+}
+.strip-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:clamp(14px,3vw,34px);padding:26px 0;
+}
+.strip-item{display:flex;flex-direction:column;gap:1px}
+.strip-item b{
+  font-size:clamp(1.55rem,3.1vw,2.05rem);font-weight:800;color:#fff;line-height:1.2;
+  letter-spacing:-.01em;
+}
+.strip-item b i{font-style:normal;font-size:.46em;font-weight:700;color:var(--turq);margin-inline-start:5px}
+.strip-item span{font-size:.82rem;color:var(--muted);line-height:1.55}
+@media (min-width:641px){
+  .strip-item + .strip-item{border-inline-start:1px solid rgba(255,255,255,.10);padding-inline-start:clamp(16px,3vw,34px)}
+}
+@media (max-width:640px){
+  .strip-grid{grid-template-columns:1fr;gap:0;padding:4px 0}
+  .strip-item{flex-direction:row;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+  .strip-item:last-child{border-bottom:0}
+  .strip-item b{font-size:1.3rem;flex:0 0 auto}
+  .strip-item span{font-size:.78rem}
+}
+
 /* ---------- water cards (direction 2: pool lanes + wave edge) ---------- */
 .on-light .card.wcard,
 .on-light .panel.wcard{
