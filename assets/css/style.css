@@ -228,6 +228,48 @@ h2{
 .on-light .card .ico{background:rgba(0,180,216,.1);border-color:rgba(0,180,216,.3)}
 .on-light .card .ico svg{color:#0090AE}
 
+/* ---------- water cards (direction 1: real water inside the card) ---------- */
+.on-light .card.wcard,
+.on-light .panel.wcard{
+  position:relative;overflow:hidden;
+  background:#071E30;
+  border-color:rgba(0,180,216,.34);
+  box-shadow:0 24px 55px rgba(10,42,67,.22);
+}
+.on-light .card.wcard::before,
+.on-light .panel.wcard::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:url("../img/water-card.jpg");
+  background-image:url("../img/water-card.webp");
+  background-size:cover;background-position:center;background-repeat:no-repeat;
+  opacity:.58;
+}
+.on-light .card.wcard::after,
+.on-light .panel.wcard::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(6,26,41,.32) 0%,rgba(6,26,41,.56) 42%,rgba(6,26,41,.82) 100%);
+}
+.on-light .card.wcard > *,
+.on-light .panel.wcard > *{position:relative;z-index:1}
+.on-light .card.wcard h3,
+.on-light .panel.wcard h3{color:#fff}
+.on-light .card.wcard p,
+.on-light .card.wcard .prog-list li,
+.on-light .panel.wcard .prog-list li{color:rgba(255,255,255,.8)}
+.on-light .panel.wcard .note{color:rgba(255,255,255,.6)}
+.on-light .card.wcard .kicker{color:#BFF3FF}
+.on-light .card.wcard .ico{
+  background:rgba(6,26,41,.55);border-color:rgba(120,225,245,.5);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
+.on-light .card.wcard .ico svg{color:#fff}
+.on-light .card.wcard .prog-list li::before,
+.on-light .panel.wcard .prog-list li::before{background:var(--turq-soft)}
+.on-light .card.wcard:hover{
+  background:#071E30;border-color:rgba(0,180,216,.6);
+  box-shadow:0 30px 65px rgba(10,42,67,.28);
+}
+
 /* certifications list */
 .cert-list{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,4vw,48px);margin-top:34px;border-top:1px solid var(--line)}
 @media (max-width:760px){.cert-list{grid-template-columns:1fr}}
