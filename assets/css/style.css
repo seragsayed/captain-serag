@@ -175,6 +175,8 @@ h2{
 .portrait .ph{position:relative;z-index:1;color:rgba(255,255,255,.55);font-size:.9rem;font-weight:600;line-height:1.8}
 .portrait .ph svg{width:34px;height:34px;margin:0 auto 10px;color:rgba(0,180,216,.8)}
 .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.portrait.has-photo::before{display:none}
+.portrait.has-photo{border-color:rgba(0,180,216,.42)}
 
 /* ---------- cards ---------- */
 .cards{display:grid;gap:18px;margin-top:40px}
