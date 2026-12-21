@@ -74,6 +74,15 @@ h2{
   border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);
 }
 .btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.btn-outline{
+  background:#FFFFFF;color:var(--ink);
+  border:1px solid rgba(10,42,67,.16);
+  box-shadow:0 10px 26px rgba(10,42,67,.08);
+}
+.btn-outline svg{color:#0090AE}
+.btn-outline:hover{background:#F1F9FC;border-color:rgba(0,180,216,.6);transform:translateY(-2px);box-shadow:0 16px 34px rgba(10,42,67,.12)}
+.plan-cta{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:520px){.plan-cta{flex-direction:column}.plan-cta .btn{width:100%}}
 .btn:active{transform:translateY(0)}
 
 /* ---------- nav ---------- */
