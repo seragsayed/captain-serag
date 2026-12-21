@@ -235,7 +235,7 @@ h2{
   border-bottom:1px solid var(--line);
 }
 .strip-grid{
-  display:grid;grid-template-columns:repeat(3,1fr);
+  display:grid;grid-template-columns:repeat(2,1fr);
   gap:clamp(14px,3vw,34px);padding:26px 0;
 }
 .strip-item{display:flex;flex-direction:column;gap:1px}
