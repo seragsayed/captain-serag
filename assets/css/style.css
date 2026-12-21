@@ -256,6 +256,15 @@ h2{
   .strip-item span{font-size:.78rem}
 }
 
+/* ---------- card whatsapp button ---------- */
+.card-wa{
+  margin-top:18px;padding:13px 20px;font-size:.9rem;gap:9px;align-self:flex-start;
+  box-shadow:0 10px 26px rgba(0,180,216,.26), inset 0 -2px 0 rgba(0,0,0,.12);
+}
+.card-wa svg{width:17px;height:17px}
+.card-wa:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(0,180,216,.36), inset 0 -2px 0 rgba(0,0,0,.12)}
+@media (max-width:640px){.card-wa{width:100%;justify-content:center;padding:14px 18px;font-size:.92rem}}
+
 /* ---------- showreel band ---------- */
 .reel-band{
   background:linear-gradient(180deg,var(--deep) 0%,var(--deep-3) 100%);
