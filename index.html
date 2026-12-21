@@ -9,10 +9,11 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="كابتن سراج | تعليم وتدريب سباحة">
 <meta property="og:description" content="من أول غطسة لسباحة واثقة. براعم، الفرق (قطاع البطولة)، كبار، وتصحيح تكنيك.">
-<meta property="og:image" content="assets/img/pool-hero.jpg">
+<meta property="og:image" content="assets/img/hero-side.jpg">
 <meta property="og:locale" content="ar_AR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A2A43'/%3E%3Ccircle cx='32' cy='24' r='7' fill='%2300B4D8'/%3E%3Cpath d='M8 40c6 0 6-5 12-5s6 5 12 5 6-5 12-5 6 5 12 5' stroke='%23fff' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Cpath d='M8 51c6 0 6-5 12-5s6 5 12 5 6-5 12-5 6 5 12 5' stroke='%2300B4D8' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="preload" href="assets/img/pool-hero.webp" as="image">
+<link rel="preload" href="assets/img/hero-side.webp" as="image" media="(min-width:641px)">
+<link rel="preload" href="assets/img/hero-tall.webp" as="image" media="(max-width:860px)">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
 <script>document.documentElement.classList.add('js');</script>
@@ -51,8 +52,10 @@
 <section class="hero" id="hero">
   <div class="hero-bg">
     <picture>
-      <source srcset="assets/img/pool-hero.webp" type="image/webp">
-      <img src="assets/img/pool-hero.jpg" alt="مسبح من فوق: مية كحلي غامق وحبل حارات تركواز" fetchpriority="high">
+      <source media="(max-width:860px)" srcset="assets/img/hero-tall.webp" type="image/webp">
+      <source media="(max-width:860px)" srcset="assets/img/hero-tall.jpg">
+      <source srcset="assets/img/hero-side.webp" type="image/webp">
+      <img src="assets/img/hero-side.jpg" alt="كابتن سراج واقف على حافة المسبح، ساعة توقيت في رقبته وكليب بورد في إيده" fetchpriority="high">
     </picture>
   </div>
   <div class="wrap">
