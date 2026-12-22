@@ -161,6 +161,7 @@ h2{
   display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:26px;
   font-size:.9rem;color:rgba(255,255,255,.62);font-weight:600;
 }
+.hero-cred{display:flex;flex-direction:column;gap:10px}
 .hero-meta span{display:inline-flex;align-items:center;gap:8px}
 .hero-meta svg{width:15px;height:15px;color:var(--turq)}
 .hero-meta .dot{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.3)}
