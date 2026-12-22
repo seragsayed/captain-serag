@@ -69,6 +69,12 @@ h2{
   box-shadow:0 14px 34px rgba(0,180,216,.32), inset 0 -2px 0 rgba(0,0,0,.12);
 }
 .btn-primary:hover{transform:translateY(-2px);box-shadow:0 20px 44px rgba(0,180,216,.42), inset 0 -2px 0 rgba(0,0,0,.12)}
+/* gold CTA — used by the «صحّحلي» series page link */
+.btn-gold{
+  background:#FED600;color:#0A2A43;
+  box-shadow:0 14px 34px rgba(254,214,0,.30), inset 0 -2px 0 rgba(0,0,0,.10);
+}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 20px 44px rgba(254,214,0,.40), inset 0 -2px 0 rgba(0,0,0,.10)}
 .btn-ghost{
   background:rgba(255,255,255,.06);color:#fff;
   border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);
