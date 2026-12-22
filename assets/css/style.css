@@ -279,6 +279,54 @@ h2{
   .strip-item span{font-size:.78rem}
 }
 
+/* ---------- testimonials ---------- */
+.quotes{
+  background:var(--deep);
+  border-bottom:1px solid var(--line);
+}
+.quotes-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:clamp(16px,3vw,34px);padding:clamp(24px,3.4vw,32px) 0 clamp(26px,3.4vw,34px);
+}
+.quote{
+  margin:0;padding-inline-start:16px;
+  border-inline-start:2px solid rgba(0,180,216,.45);
+}
+.quote blockquote{
+  margin:0;padding:0;border:0;
+  font-size:clamp(.93rem,1.7vw,1.02rem);font-weight:600;
+  color:#fff;line-height:1.75;text-wrap:balance;
+}
+.quote figcaption{
+  margin-top:9px;font-size:.8rem;font-weight:700;
+  color:rgba(255,255,255,.55);
+}
+@media (max-width:760px){
+  .quotes-grid{grid-template-columns:1fr;gap:16px;padding:22px 0 24px}
+  .quote blockquote{font-size:.95rem;line-height:1.7}
+}
+
+/* ---------- single quote (plans) ---------- */
+.plan-quote-wrap{
+  margin-top:clamp(30px,4.2vw,46px);
+  padding-top:clamp(20px,3vw,28px);
+  border-top:1px solid var(--ink-line);
+}
+.plan-quote{
+  margin:0;padding-inline-start:20px;
+  border-inline-start:3px solid rgba(0,180,216,.6);
+  max-width:80ch;
+}
+.plan-quote blockquote{
+  margin:0;padding:0;border:0;
+  font-size:clamp(1rem,2.1vw,1.14rem);font-weight:600;
+  color:var(--ink);line-height:1.8;text-wrap:balance;
+}
+.plan-quote figcaption{
+  margin-top:10px;font-size:.84rem;font-weight:700;
+  color:var(--ink-muted);
+}
+
 /* ---------- card whatsapp button ---------- */
 .on-light .card.wcard{display:flex;flex-direction:column}
 .on-light .card.wcard .card-wa{margin-top:auto}
