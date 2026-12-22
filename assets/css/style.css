@@ -603,18 +603,21 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--turq);outline-offse
   .nav.scrolled .nav-row{margin-top:6px}
 }
 
-/* ---------- language switch ---------- */
+/* ---------- language switch (takes the header CTA slot) ---------- */
 .lang-switch{
-  display:inline-flex;align-items:center;justify-content:center;
-  min-width:46px;height:38px;padding:0 13px;border-radius:999px;
-  border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:700;font-size:.8rem;
-  letter-spacing:.03em;line-height:1;white-space:nowrap;
-  transition:background .2s,border-color .2s,transform .2s;
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:13px 22px;border-radius:999px;border:0;
+  background:var(--turq);color:#04222F;font-weight:700;font-size:.92rem;line-height:1;
+  letter-spacing:.02em;white-space:nowrap;cursor:pointer;
+  box-shadow:0 14px 34px rgba(0,180,216,.32), inset 0 -2px 0 rgba(0,0,0,.12);
+  transition:transform .25s var(--ease), box-shadow .25s var(--ease);
 }
-.lang-switch:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5)}
-.lang-switch:active{transform:translateY(1px)}
+.lang-switch svg{width:18px;height:18px;flex:0 0 auto}
+.lang-switch:hover{transform:translateY(-2px);box-shadow:0 20px 44px rgba(0,180,216,.42), inset 0 -2px 0 rgba(0,0,0,.12)}
+.lang-switch:active{transform:translateY(0)}
 @media (max-width:520px){
-  .lang-switch{height:34px;min-width:40px;padding:0 10px;font-size:.75rem}
+  .lang-switch{padding:11px 16px;font-size:.82rem;gap:7px}
+  .lang-switch svg{width:15px;height:15px}
 }
 /* LTR mirroring: photo moves to the right, copy to the left */
 html[dir="ltr"] .hero-bg img{
