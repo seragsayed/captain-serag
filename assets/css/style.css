@@ -602,3 +602,37 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--turq);outline-offse
   section{scroll-margin-top:126px}
   .nav.scrolled .nav-row{margin-top:6px}
 }
+
+/* ---------- language switch ---------- */
+.lang-switch{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:46px;height:38px;padding:0 13px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:700;font-size:.8rem;
+  letter-spacing:.03em;line-height:1;white-space:nowrap;
+  transition:background .2s,border-color .2s,transform .2s;
+}
+.lang-switch:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5)}
+.lang-switch:active{transform:translateY(1px)}
+@media (max-width:520px){
+  .lang-switch{height:34px;min-width:40px;padding:0 10px;font-size:.75rem}
+}
+/* LTR mirroring: photo moves to the right, copy to the left */
+html[dir="ltr"] .hero-bg img{
+  left:auto;right:0;
+  -webkit-mask-image:linear-gradient(to left,#000 68%,rgba(0,0,0,.6) 86%,rgba(0,0,0,0) 100%);
+  mask-image:linear-gradient(to left,#000 68%,rgba(0,0,0,.6) 86%,rgba(0,0,0,0) 100%);
+}
+html[dir="ltr"] .hero-bg::after{background:
+  linear-gradient(180deg,rgba(10,42,67,.78) 0%,rgba(10,42,67,.34) 18%,rgba(10,42,67,.24) 38%,rgba(10,42,67,.62) 58%,rgba(10,42,67,.93) 80%,var(--deep) 100%),
+  radial-gradient(120% 70% at 12% 4%,rgba(0,180,216,.20),rgba(0,180,216,0) 60%),
+  linear-gradient(90deg,rgba(10,42,67,.9) 0%,rgba(10,42,67,.62) 26%,rgba(10,42,67,.18) 52%,rgba(10,42,67,0) 72%)}
+html[dir="ltr"] .nav-links a::after{transform-origin:left}
+
+@media (max-width:520px){
+  .brand{font-size:.92rem;gap:9px;white-space:nowrap}
+  .brand .mark{width:34px;height:34px}
+  .brand .mark svg{width:19px;height:19px}
+  .nav .btn{padding:11px 15px;font-size:.82rem;gap:7px}
+  .nav .btn svg{width:15px;height:15px}
+  .nav .wrap{gap:10px}
+}

@@ -77,3 +77,18 @@
   window.addEventListener('resize', sync, { passive: true });
   window.addEventListener('load', sync);
 })();
+
+(function () {
+  var sw = document.querySelector('.lang-switch');
+  if (sw) {
+    sw.addEventListener('click', function () {
+      try { localStorage.setItem('cs-lang', sw.getAttribute('data-lang')); } catch (e) {}
+    });
+  }
+  try {
+    var saved = localStorage.getItem('cs-lang');
+    var isEn = document.documentElement.lang === 'en';
+    if (saved === 'en' && !isEn) location.replace('en.html');
+    else if (saved === 'ar' && isEn) location.replace('index.html');
+  } catch (e) {}
+})();
