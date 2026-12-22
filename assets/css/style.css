@@ -197,7 +197,7 @@ h2{
   transition:border-color .25s var(--ease),background .25s var(--ease);
 }
 .club-in{display:flex;flex-direction:column;gap:1px;line-height:1.35}
-.club b{font-weight:800;font-size:.88rem;color:#fff;direction:ltr;unicode-bidi:isolate;letter-spacing:.2px}
+.club b{font-weight:800;font-size:.88rem;color:#fff;direction:rtl;unicode-bidi:isolate;letter-spacing:0}
 .club.is-ar b{direction:rtl;unicode-bidi:isolate;letter-spacing:0}
 .club i{font-style:normal;font-size:.72rem;color:var(--muted)}
 @media (max-width:760px){.club{flex:1 1 100%;justify-content:flex-start}}
