@@ -65,3 +65,15 @@
     });
   }
 })();
+
+(function () {
+  var row = document.querySelector('.nav-row');
+  if (!row) return;
+  var sync = function () {
+    if (row.scrollWidth > row.clientWidth + 2) row.classList.add('is-scroll');
+    else row.classList.remove('is-scroll');
+  };
+  sync();
+  window.addEventListener('resize', sync, { passive: true });
+  window.addEventListener('load', sync);
+})();
