@@ -750,6 +750,8 @@ video{-webkit-user-drag:none;user-drag:none;-webkit-touch-callout:none}
 }
 @media (min-width:641px){
   .strip-grid{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+  /* first slot is a text label, not a number: keep it on one line at every desktop width */
+  .strip-item:first-child b{font-size:clamp(1.3rem,2.3vw,1.9rem);letter-spacing:-.02em;white-space:nowrap}
 }
 /* short phones (SE-sized viewports): trim the hero so the fixed button still clears both CTAs */
 @media (max-width:860px) and (max-height:828px){
