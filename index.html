@@ -21,7 +21,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A2A43'/%3E%3Ccircle cx='32' cy='24' r='7' fill='%2300B4D8'/%3E%3Cpath d='M8 40c6 0 6-5 12-5s6 5 12 5 6-5 12-5 6 5 12 5' stroke='%23fff' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Cpath d='M8 51c6 0 6-5 12-5s6 5 12 5 6-5 12-5 6 5 12 5' stroke='%2300B4D8' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/img/hero-tall.webp" as="image" media="(max-width:860px)">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
-<link rel="stylesheet" href="assets/css/style.css?v=20261224bb">
+<link rel="stylesheet" href="assets/css/style.css?v=20261224bk">
 <script>document.documentElement.classList.add('js');</script>
 <link rel="alternate" hreflang="ar" href="index.html">
 <link rel="alternate" hreflang="en" href="en.html">
@@ -220,63 +220,61 @@
       <h2>معتمد ومؤهّل</h2>
       <p class="lead">شهادات التدريب والإنقاذ والإسعافات، وأساس أكاديمي في التربية الرياضية.</p>
     </div>
-    <div class="cert-list">
+    <div class="cert-list cert-cards" id="certGrid" hidden>
       <div class="cert reveal">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <button class="cert-thumb" type="button" data-full="assets/img/certs/cert-07.webp" aria-label="عرض صورة الشهادة: بكالوريوس تربية رياضية"><img src="assets/img/certs/cert-07.webp" alt="شهادة بكالوريوس التربية الرياضية من جامعة بني سويف" width="1200" height="1748" loading="lazy" decoding="async">
+        </button>
+        <div class="cert-body">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5-9-5Z"/><path d="M7 11v5c0 1.7 2.2 3 5 3s5-1.3 5-3v-5"/></svg></div>
         <div>
-          <p class="tagline">اعتماد دولي</p>
-          <h3>مدرب سباحة معتمد</h3>
-          <p>الاتحاد الدولي للغوص والإنقاذ.</p>
+          <p class="tagline">تعليم</p>
+          <h3>بكالوريوس تربية رياضية</h3>
+          <p>كلية التربية الرياضية، جامعة بني سويف.</p>
+        </div>
         </div>
       </div>
       <div class="cert reveal">
+        <button class="cert-thumb" type="button" data-full="assets/img/certs/cert-02.webp" aria-label="عرض صورة الشهادة: مدرب سباحة معتمد"><img src="assets/img/certs/cert-02.webp" alt="شهادة مدرب سباحة معتمد من الاتحاد المصري للغوص والإنقاذ" width="1200" height="1690" loading="lazy" decoding="async">
+        </button>
+        <div class="cert-body">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6l7-3Z"/><path d="M9 12l2 2 4-4"/></svg></div>
         <div>
           <p class="tagline">اعتماد مصري</p>
           <h3>مدرب سباحة معتمد</h3>
           <p>الاتحاد المصري للغوص والإنقاذ.</p>
         </div>
-      </div>
-      <div class="cert reveal">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 18c3 0 3-2.5 6-2.5s3 2.5 6 2.5 3-2.5 4-2.5"/><path d="M4 11c3 0 3-2.5 6-2.5s3 2.5 6 2.5 3-2.5 4-2.5"/><circle cx="8" cy="4.5" r="1.8"/></svg></div>
-        <div>
-          <p class="tagline">تدريب</p>
-          <h3>دورة مدرب سباحة</h3>
-          <p>تأهيل تدريب السباحة والمستويات المختلفة.</p>
         </div>
       </div>
       <div class="cert reveal">
+        <button class="cert-thumb" type="button" data-full="assets/img/certs/cert-04.webp" aria-label="عرض صورة الشهادة: دورة منقذ سباحة"><img src="assets/img/certs/cert-04.webp" alt="شهادة منقذ سباحة دولي من الاتحاد الدولي للإنقاذ ILS" width="1200" height="1736" loading="lazy" decoding="async">
+        </button>
+        <div class="cert-body">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="13" r="6"/><path d="M12 3v4M9.5 13h5M12 10.5v5"/></svg></div>
         <div>
           <p class="tagline">إنقاذ</p>
           <h3>دورة منقذ سباحة</h3>
           <p>إنقاذ وإسعاف داخل الحوض والتعامل مع الحالات الطارئة.</p>
         </div>
-      </div>
-      <div class="cert reveal">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg></div>
-        <div>
-          <p class="tagline">إصابات</p>
-          <h3>الإصابات الرياضية والإسعافات الأولية</h3>
-          <p>إسعافات أولية وتدليك رياضي.</p>
         </div>
       </div>
       <div class="cert reveal">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3v6a3 3 0 0 0 6 0V3"/><path d="M10 12v9"/><path d="M16 3c2 1.5 3 4 3 7s-1 4-3 4"/></svg></div>
+        <button class="cert-thumb" type="button" data-full="assets/img/certs/cert-08.webp" aria-label="عرض صورة الشهادة: خمس سنين خبرة موثّقة"><img src="assets/img/certs/cert-08.webp" alt="شهادة خبرة موثّقة من وزارة العدل — خمس سنين خبرة تدريب" width="1200" height="1734" loading="lazy" decoding="async">
+        </button>
+        <div class="cert-body">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="9" r="5.2"/><path d="M8.6 13.4 7 21l5-2.6 5 2.6-1.6-7.6"/></svg></div>
         <div>
-          <p class="tagline">تغذية</p>
-          <h3>دورة التغذية العلاجية</h3>
-          <p>أساسيات تغذية الرياضي وربطها ببرنامج التدريب.</p>
+          <p class="tagline">خبرة تدريب</p>
+          <h3>خمس سنين خبرة موثّقة</h3>
+          <p>شهادة خبرة موثّقة — تدريس التربية الرياضية في مركز تدريب معتمد.</p>
+        </div>
         </div>
       </div>
-      <div class="cert reveal">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5-9-5Z"/><path d="M7 11v5c0 1.7 2.2 3 5 3s5-1.3 5-3v-5"/></svg></div>
-        <div>
-          <p class="tagline">تعليم</p>
-          <h3>بكالوريوس تربية رياضية</h3>
-          <p>كلية التربية الرياضية، تخرج ٢٠١٩.</p>
-        </div>
-      </div>
+    </div>
+    <div class="certs-toggle-row">
+      <button class="certs-toggle" type="button" id="certsToggle" aria-expanded="false" aria-controls="certGrid">
+        <span class="ct-label">شوف الشهادات</span>
+        <svg class="ct-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
     </div>
   </div>
 </section>
@@ -484,6 +482,52 @@
 <a class="fab" href="https://wa.me/201055937072?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%8A%D8%A7%20%D9%83%D8%A7%D8%A8%D8%AA%D9%86%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%AD%D8%B5%D8%A9%20%D8%B3%D8%A8%D8%A7%D8%AD%D8%A9" target="_blank" rel="noopener" aria-label="احجز على واتساب">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29Z"/></svg>
 </a>
+
+
+<!-- lightbox صور الشهادات -->
+<div class="lightbox" id="certLightbox" hidden role="dialog" aria-modal="true" aria-label="صورة الشهادة">
+  <button class="lb-close" type="button" aria-label="إغلاق">×</button>
+  <img alt="" hidden>
+  <p class="lb-note">صورة الشهادة هتتضاف قريب</p>
+</div>
+
+<script>
+(function(){
+  var lb=document.getElementById('certLightbox'); if(!lb) return;
+  var img=lb.querySelector('img'), note=lb.querySelector('.lb-note');
+  function open(src,alt){
+    if(src){ img.src=src; img.alt=alt||''; img.hidden=false; note.hidden=true; }
+    else { img.removeAttribute('src'); img.hidden=true; note.hidden=false; }
+    lb.hidden=false; document.body.style.overflow='hidden';
+  }
+  function close(){ lb.hidden=true; document.body.style.overflow=''; }
+  document.querySelectorAll('.cert-thumb').forEach(function(b){
+    b.addEventListener('click',function(){
+      var i=b.querySelector('img');
+      open(b.getAttribute('data-full'), i?i.alt:b.getAttribute('aria-label'));
+    });
+  });
+  lb.addEventListener('click',function(e){ if(e.target===lb||e.target.classList.contains('lb-close')) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!lb.hidden) close(); });
+})();
+
+(function(){
+  var btn=document.getElementById('certsToggle'), grid=document.getElementById('certGrid');
+  if(!btn||!grid) return;
+  var lbl=btn.querySelector('.ct-label');
+  function set(open){
+    grid.hidden=!open;
+    var sec=document.getElementById('certs');
+    if(sec) sec.classList.toggle('certs-collapsed', !open);
+    btn.setAttribute('aria-expanded', open?'true':'false');
+    btn.classList.toggle('is-open', open);
+    if(lbl) lbl.textContent = open ? 'اخفي الشهادات' : 'شوف الشهادات';
+    if(open){ grid.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); }); }
+  }
+  btn.addEventListener('click', function(){ set(grid.hidden); });
+  set(false);
+})();
+</script>
 
 <script src="assets/js/main.js?v=5a6a6965af" defer></script>
 <script src="assets/js/hero-motion.js?v=70753372f6" defer></script>
