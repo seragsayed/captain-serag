@@ -121,33 +121,5 @@
     img.addEventListener('dragstart', function (e) { e.preventDefault(); });
   });
 
-  /* --- pinch zoom (iOS Safari ignores user-scalable=no) --- */
-  ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (t) {
-    document.addEventListener(t, function (e) { e.preventDefault(); }, { passive: false });
-  });
-  document.addEventListener('touchstart', function (e) {
-    if (e.touches && e.touches.length > 1) e.preventDefault();
-  }, { passive: false });
-  document.addEventListener('touchmove', function (e) {
-    if (e.touches && e.touches.length > 1) e.preventDefault();
-  }, { passive: false });
-
-  /* --- double-tap zoom --- */
-  var lastTap = 0;
-  document.addEventListener('touchend', function (e) {
-    var now = Date.now();
-    var t = e.target;
-    var interactive = t && t.closest && t.closest('a,button,input,textarea,select,label,video');
-    if (!interactive && now - lastTap <= 320) e.preventDefault();
-    lastTap = now;
-  }, { passive: false });
-  document.addEventListener('dblclick', function (e) { e.preventDefault(); }, { passive: false });
-
-  /* --- desktop ctrl/cmd zoom --- */
-  document.addEventListener('wheel', function (e) {
-    if (e.ctrlKey || e.metaKey) e.preventDefault();
-  }, { passive: false });
-  document.addEventListener('keydown', function (e) {
-    if ((e.ctrlKey || e.metaKey) && ['+', '-', '=', '0', '_'].indexOf(e.key) > -1) e.preventDefault();
-  }, true);
+  /* zoom (pinch, double-tap, ctrl/cmd +/-) is left to the browser on purpose */
 })();

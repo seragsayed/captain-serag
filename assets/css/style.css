@@ -654,7 +654,7 @@ html[dir="ltr"] .nav-links a::after{transform-origin:left}
 html,body{
   -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;
   -webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;
-  touch-action:pan-x pan-y;
+  /* zoom left to the browser; copy/image protection stays below */
   -webkit-text-size-adjust:100%;text-size-adjust:100%;
 }
 input,textarea,select,[contenteditable="true"]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
