@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Series | Captain Serag</title>
+<meta name="description" content="All of Captain Serag's series in one place: Sahahly, Khattitli, Darrebni, Allemni and Tips. Short video episodes, one minute each.">
+<meta name="theme-color" content="#153250">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Series | Captain Serag">
+<meta property="og:description" content="Sahahly, Khattitli, Darrebni, Allemni and Tips. Every series in one place.">
+<meta property="og:image" content="assets/img/sahahly/ad.jpg">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23153250'/%3E%3Ccircle cx='26' cy='34' r='11' fill='none' stroke='%23FED600' stroke-width='6'/%3E%3Cpath d='M36 29h16v9H36z' fill='%23FED600'/%3E%3Ccircle cx='26' cy='34' r='4' fill='%23FED600'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://seragsayed.github.io/captain-serag/series-en.html">
+<link rel="alternate" hreflang="ar" href="https://seragsayed.github.io/captain-serag/series.html">
+<link rel="alternate" hreflang="en" href="https://seragsayed.github.io/captain-serag/series-en.html">
+<link rel="alternate" hreflang="x-default" href="https://seragsayed.github.io/captain-serag/series.html">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+/* ============================================================
+   Series page
+   Identity: navy #153250 · gold #FED600 · Cairo typeface
+   ============================================================ */
+:root{
+  --navy:#153250;
+  --navy-2:#1C4267;
+  --navy-3:#0D2338;
+  --gold:#FED600;
+  --gold-2:#FFE45C;
+  --white:#fff;
+  --muted:rgba(255,255,255,.72);
+  --muted-2:rgba(255,255,255,.5);
+  --card:rgba(255,255,255,.05);
+  --card-line:rgba(255,255,255,.1);
+  --radius:22px;
+  --max:620px;
+  --pad:clamp(18px,5vw,26px);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;color:var(--white);
+  font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-weight:400;line-height:1.7;
+  background:var(--navy);
+  background-image:
+    radial-gradient(90% 48% at 50% -6%, #22507B 0%, rgba(34,80,123,0) 70%),
+    radial-gradient(70% 40% at 90% 100%, rgba(254,214,0,.10) 0%, rgba(254,214,0,0) 65%),
+    linear-gradient(180deg,#17375A 0%, #153250 42%, #0D2338 100%);
+  background-attachment:fixed;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--gold);color:#12293F}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky;top:0;z-index:20;
+  padding:12px 0;
+  background:rgba(13,35,56,.82);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.topbar .mark{display:flex;align-items:center;gap:8px;font-weight:900;font-size:1.06rem;letter-spacing:-.2px;color:var(--gold);line-height:1}
+.topbar .mark span{
+  font-size:.62rem;font-weight:700;color:var(--muted-2);letter-spacing:.06em;
+  border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:4px 7px;line-height:1;
+}
+.topbar .site{
+  font-size:.78rem;font-weight:700;color:var(--muted);
+  border:1px solid rgba(255,255,255,.18);border-radius:999px;
+  padding:7px 13px;line-height:1;white-space:nowrap;
+  transition:color .2s var(--ease),border-color .2s var(--ease);
+}
+.topbar .site:hover{color:var(--gold);border-color:rgba(254,214,0,.45)}
+.topbar-actions{display:flex;align-items:center;gap:8px}
+.topbar .lang-switch{font-size:.74rem;font-weight:800;color:var(--gold);border:1px solid rgba(254,214,0,.42);border-radius:999px;padding:6px 11px;line-height:1;white-space:nowrap;text-decoration:none}
+.topbar .lang-switch:hover{background:rgba(254,214,0,.12)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:clamp(30px,8vw,54px) 0 clamp(22px,5vw,32px);text-align:center;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset-inline:50%;top:-90px;translate:-50% 0;
+  width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(254,214,0,.20) 0%,rgba(254,214,0,0) 68%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.74rem;font-weight:700;letter-spacing:.02em;
+  color:var(--gold);background:rgba(254,214,0,.1);
+  border:1px solid rgba(254,214,0,.3);
+  border-radius:999px;padding:7px 15px;line-height:1;margin-bottom:18px;
+}
+.hero h1{
+  margin:0;font-size:clamp(2.6rem,13.6vw,4.4rem);font-weight:900;line-height:1.32;
+  letter-spacing:-1px;color:var(--gold);white-space:nowrap;margin-bottom:10px;
+  text-shadow:0 10px 34px rgba(254,214,0,.22);
+}
+.hero .tag{
+  margin:16px auto 0;max-width:26ch;
+  font-size:clamp(1rem,4.1vw,1.13rem);font-weight:600;line-height:1.75;color:rgba(255,255,255,.9);
+}
+.hero .tag b{color:var(--gold);font-weight:800}
+.hero .facts{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:8px;
+  margin-top:20px;
+}
+.fact{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:.78rem;font-weight:700;color:var(--muted);
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  border-radius:999px;padding:8px 14px;line-height:1;
+}
+.fact i{width:6px;height:6px;border-radius:50%;background:var(--gold);display:inline-block;flex:0 0 auto}
+
+/* ---------- section label ---------- */
+.label{
+  display:flex;align-items:center;gap:12px;
+  margin:6px 0 14px;font-size:.8rem;font-weight:800;color:var(--muted-2);
+  letter-spacing:.04em;
+}
+.label::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,rgba(255,255,255,.18),rgba(255,255,255,0))}
+
+/* ---------- episode cards ---------- */
+.eps{display:grid;gap:12px;padding-bottom:8px}
+.ep{
+  display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:stretch;
+  background:var(--card);border:1px solid var(--card-line);
+  border-radius:var(--radius);padding:11px;
+  transition:transform .22s var(--ease),border-color .22s var(--ease),background .22s var(--ease);
+}
+.ep:hover,.ep:focus-visible{background:rgba(255,255,255,.08);border-color:rgba(254,214,0,.42);transform:translateY(-2px)}
+.ep:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.ep-cover{
+  position:relative;display:block;align-self:start;aspect-ratio:9/16;border-radius:15px;overflow:hidden;
+  border:1px solid rgba(254,214,0,.3);background:var(--navy-3);
+}
+.ep-cover img{width:100%;height:100%;object-fit:cover;aspect-ratio:9/16}
+.ep-cover::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(60% 45% at 50% 50%,rgba(10,28,46,.34) 0%,rgba(10,28,46,.06) 100%);
+}
+.ep-play{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;
+  width:38px;height:38px;border-radius:50%;
+  background:rgba(254,214,0,.94);color:#12293F;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 18px rgba(0,0,0,.34);
+  transition:transform .22s var(--ease),background .22s var(--ease);
+}
+.ep:hover .ep-play{transform:translate(-50%,-50%) scale(1.08);background:var(--gold)}
+.ep-play svg{width:16px;height:16px;margin-inline-start:2px}
+.ep-body{display:flex;flex-direction:column;justify-content:center;gap:7px;min-width:0;padding:2px 0;text-align:start}
+.ep-body>*{flex:0 0 auto}
+.ep-num{
+  align-self:flex-start;
+  font-size:.68rem;font-weight:800;letter-spacing:.06em;line-height:1;
+  color:var(--gold);background:rgba(254,214,0,.12);
+  border:1px solid rgba(254,214,0,.28);border-radius:7px;padding:6px 9px;
+}
+.ep-title{margin:2px 0 0;font-size:1.02rem;font-weight:800;line-height:1.45;color:#fff}
+.ep-desc{margin:0;font-size:.82rem;line-height:1.6;color:var(--muted)}
+.ep-cta{
+  margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:7px;
+  font-size:.8rem;font-weight:800;color:var(--gold);
+}
+.ep-cta svg{width:14px;height:14px;flex:0 0 auto}
+
+/* ---------- stroke sections ---------- */
+.jump{
+  display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 8px;margin:4px 0 6px;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;
+}
+.jump::-webkit-scrollbar{display:none}
+.jump a{
+  flex:0 1 auto;text-align:center;font-size:.74rem;font-weight:800;color:rgba(255,255,255,.82);
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+  border-radius:999px;padding:9px 8px;line-height:1;white-space:nowrap;
+}
+.jump a:active{background:rgba(254,214,0,.16);border-color:rgba(254,214,0,.42);color:var(--gold)}
+
+.stroke{margin-top:24px;scroll-margin-top:70px}
+.stroke-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}
+.stroke-head h3{
+  margin:0;display:flex;align-items:center;gap:9px;
+  font-size:1.14rem;font-weight:900;letter-spacing:-.2px;color:#fff;line-height:1.4;
+}
+.stroke-head h3::before{content:"";width:9px;height:9px;border-radius:3px;background:var(--gold);flex:0 0 auto}
+.stroke-tag{
+  font-size:.72rem;font-weight:800;color:var(--muted-2);
+  border:1px solid rgba(255,255,255,.12);border-radius:999px;
+  padding:6px 11px;line-height:1;white-space:nowrap;
+}
+.stroke-tag.soon{color:var(--gold);background:rgba(254,214,0,.1);border-color:rgba(254,214,0,.32)}
+.ep-empty{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+  text-align:center;padding:26px 18px;border-radius:var(--radius);
+  border:1px dashed rgba(254,214,0,.3);background:rgba(255,255,255,.03);
+}
+.ep-empty b{font-size:.98rem;font-weight:900;color:var(--gold)}
+.ep-empty span{font-size:.82rem;color:var(--muted)}
+
+/* ---------- follow ---------- */
+.follow{
+  margin:26px 0 0;padding:22px 18px;text-align:center;
+  border:1px solid rgba(254,214,0,.26);border-radius:var(--radius);
+  background:linear-gradient(180deg,rgba(254,214,0,.1) 0%,rgba(254,214,0,.03) 100%);
+}
+.follow p{margin:0 0 14px;font-size:.95rem;font-weight:600;color:rgba(255,255,255,.86)}
+.btn-gold{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;padding:16px 22px;border-radius:999px;
+  background:var(--gold);color:#12293F;
+  font-size:1rem;font-weight:900;line-height:1;
+  box-shadow:0 12px 28px rgba(254,214,0,.26), inset 0 -2px 0 rgba(0,0,0,.12);
+  transition:transform .22s var(--ease),box-shadow .22s var(--ease),background .22s var(--ease);
+}
+.btn-gold svg{width:19px;height:19px;flex:0 0 auto}
+.btn-gold:hover{background:var(--gold-2);transform:translateY(-2px);box-shadow:0 18px 34px rgba(254,214,0,.34), inset 0 -2px 0 rgba(0,0,0,.12)}
+.btn-gold:active{transform:translateY(0)}
+.handle{display:block;margin-top:12px;font-size:.8rem;font-weight:700;color:var(--muted-2);direction:ltr}
+
+/* ---------- footer ---------- */
+.foot{
+  margin-top:30px;padding:22px 0 34px;text-align:center;
+  border-top:1px solid rgba(255,255,255,.09);
+  font-size:.8rem;color:var(--muted-2);
+}
+.foot a{color:var(--muted);font-weight:700;border-bottom:1px solid rgba(254,214,0,.35);padding-bottom:1px}
+.foot a:hover{color:var(--gold)}
+.foot .who{margin:0 0 6px;font-weight:800;color:rgba(255,255,255,.8);font-size:.88rem}
+
+@media (max-width:359px){
+  .ep{grid-template-columns:104px 1fr;gap:11px;padding:10px}
+  .ep-title{font-size:.96rem}
+  .ep-desc{font-size:.79rem}
+  .ep-num{font-size:.64rem}
+  .jump a{font-size:.7rem;padding:8px 6px}
+}
+@media (min-width:560px){
+  .ep{grid-template-columns:150px 1fr;gap:18px;padding:13px}
+  .ep-title{font-size:1.16rem}
+  .ep-desc{font-size:.88rem}
+  .ep-num{font-size:.7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important}
+}
+</style>
+<style>
+/* ---------- series hub ---------- */
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:4px var(--pad) 10px}
+.tabs a{
+  font-size:.73rem;font-weight:800;color:rgba(255,255,255,.8);text-align:center;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  border-radius:10px;padding:9px 2px;line-height:1;
+}
+.tabs a:hover,.tabs a:focus-visible{color:var(--gold);border-color:rgba(254,214,0,.42);background:rgba(254,214,0,.1)}
+
+.series-block{margin-top:30px;padding-top:26px;border-top:1px solid rgba(255,255,255,.09);scroll-margin-top:126px}
+.series-block:first-of-type{border-top:0;padding-top:0;margin-top:4px}
+.series-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 6px}
+.series-head h2{
+  margin:0;display:flex;align-items:center;gap:10px;
+  font-size:1.42rem;font-weight:900;color:#fff;letter-spacing:-.3px;line-height:1.45;
+}
+.series-head h2::before{content:"";width:4px;height:24px;border-radius:3px;background:var(--gold);flex:0 0 auto}
+.series-lead{margin:0 0 4px;font-size:.87rem;color:var(--muted);line-height:1.75}
+.series-block .stroke{margin-top:18px;scroll-margin-top:126px}
+.series-block .ep-empty{margin-top:14px}
+@media (max-width:359px){
+  .tabs a{font-size:.64rem;padding:7px 1px}
+  .series-head h2{font-size:1.3rem}
+}
+
+/* ---------- in-page episode player ---------- */
+.eps{gap:18px}
+.ep-item{display:block}
+.ep-links{display:flex;flex-wrap:nowrap;align-items:center;gap:7px;margin:9px 0 0 2px}
+@media (max-width:400px){.ep-links{gap:6px}}
+.ep-link{
+  display:inline-flex;align-items:center;gap:6px;font-family:inherit;
+  font-size:.74rem;font-weight:800;line-height:1;
+  color:rgba(255,255,255,.74);background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.13);border-radius:999px;padding:7px 10px;white-space:nowrap;
+  text-decoration:none;cursor:pointer;appearance:none;-webkit-appearance:none;
+  transition:background .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease);
+}
+.ep-link svg{width:12px;height:12px;flex:0 0 auto}
+.ep-link:hover,.ep-link:focus-visible{color:var(--gold);border-color:rgba(254,214,0,.45);background:rgba(254,214,0,.1)}
+.ep-link-play{color:var(--gold);border-color:rgba(254,214,0,.34);background:rgba(254,214,0,.08)}
+.ep-link-play svg{margin-inline-start:1px}
+@media (max-width:400px){.ep-link{padding:6px 8px;font-size:.69rem;gap:5px}.ep-link svg{width:11px;height:11px}}
+
+button.ep{width:100%;font:inherit;color:inherit;text-align:start;appearance:none;-webkit-appearance:none;cursor:pointer}
+.ep-len{
+  position:absolute;left:6px;bottom:6px;z-index:2;
+  background:rgba(10,28,46,.82);color:#fff;border-radius:6px;
+  font-size:.62rem;font-weight:800;padding:2px 6px;line-height:1.5;font-variant-numeric:tabular-nums;
+}
+.sp{position:fixed;inset:0;z-index:120;background:#08192a;overscroll-behavior:contain}
+.sp[hidden]{display:none}
+.sp video{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:min(100vw,calc(100vh * 9 / 16));height:auto;max-height:100vh;aspect-ratio:9/16;
+  background:#000;display:block;
+}
+@supports (height:100dvh){.sp video{width:min(100vw,calc(100dvh * 9 / 16));max-height:100dvh}}
+.sp-cap{
+  position:absolute;top:calc(14px + env(safe-area-inset-top));inset-inline:0;z-index:2;
+  width:fit-content;max-width:calc(100vw - 132px);margin-inline:auto;
+  text-align:center;padding:5px 14px;border-radius:999px;
+  background:rgba(8,25,42,.66);border:1px solid rgba(254,214,0,.3);backdrop-filter:blur(6px);
+  font-size:.78rem;font-weight:800;line-height:1.6;color:var(--gold);pointer-events:none;
+}
+.sp-btn{
+  position:absolute;z-index:3;width:42px;height:42px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.16);background:rgba(10,25,40,.62);color:#fff;
+  font-size:1.35rem;line-height:1;display:flex;align-items:center;justify-content:center;
+  cursor:pointer;-webkit-tap-highlight-color:transparent;backdrop-filter:blur(4px);
+}
+.sp-btn:hover,.sp-btn:focus-visible{background:rgba(254,214,0,.2);border-color:rgba(254,214,0,.5);color:var(--gold)}
+.sp-close{top:calc(10px + env(safe-area-inset-top));inset-inline-end:10px;width:46px;height:46px}
+.sp-prev{inset-inline-start:8px;top:50%;transform:translateY(-50%)}
+.sp-next{inset-inline-end:8px;top:50%;transform:translateY(-50%)}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="mark" href="en.html">Captain Serag</a>
+    <div class="topbar-actions">
+      <a class="lang-switch" href="series.html" hreflang="ar" data-lang="ar">عربي</a>
+      <a class="site" href="https://www.instagram.com/serag_ghaitah" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+  <nav class="wrap tabs" aria-label="Series">
+    <a href="#sahahly">Sahahly</a>
+    <a href="#khattitli">Khattitli</a>
+    <a href="#darrebni">Darrebni</a>
+    <a href="#allemni">Allemni</a>
+    <a href="#nassaih">Tips</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Five short series</span>
+      <h1>The Series</h1>
+      <p class="tag">Correction, planning, coaching, teaching and tips. <b>Every episode is one minute.</b></p>
+      <div class="facts">
+        <span class="fact"><i></i>5 series</span>
+        <span class="fact"><i></i>One minute per episode</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="Series">
+    <!-- ══════════════════ 1 — Sahahly ══════════════════ -->
+    <section class="series-block" id="sahahly" aria-labelledby="sahahly-t">
+      <div class="series-head">
+        <h2 id="sahahly-t">Sahahly</h2>
+        <span class="stroke-tag">4 episodes</span>
+      </div>
+      <p class="series-lead">One common fault in each stroke, and the fix for it. Every episode is one minute, and you watch it right here without leaving the page.</p>
+
+      <section class="stroke" id="freestyle" aria-labelledby="freestyle-t">
+        <div class="stroke-head">
+          <h3 id="freestyle-t">Freestyle</h3>
+        </div>
+        <div class="eps">
+        <div class="ep-item">
+        <button class="ep" type="button" data-vid="assets/video/sahahly/promo.mp4" data-ep="Trailer" data-title="Official series trailer">
+          <span class="ep-cover">
+            <img src="assets/img/sahahly/ad.jpg" width="720" height="1280" alt="Official Sahahly series trailer" fetchpriority="high">
+            <span class="ep-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+            <span class="ep-len" dir="ltr">0:30</span>
+          </span>
+          <span class="ep-body">
+            <span class="ep-num">Trailer</span>
+            <span class="ep-title">Official series trailer</span>
+            <span class="ep-desc">We fix your swimming faults, episode after episode.</span>
+          </span>
+        </button>
+        <div class="ep-links">
+          <button class="ep-link ep-link-play" type="button" data-vid="assets/video/sahahly/promo.mp4" data-ep="Trailer" data-title="Official series trailer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg> Play here</button>
+          <a class="ep-link" href="https://www.instagram.com/reel/DhLLDYexGiY/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg> Instagram</a>
+          <a class="ep-link" href="https://www.tiktok.com/@serag_ghaitah/video/7721400263705152788" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8a5.4 5.4 0 0 1-3.4-1.2v9.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v2.9a2.7 2.7 0 1 0 1.9 2.6V2h2.9a5.4 5.4 0 0 0 5.4 5.1v2.9c-.7 0-1.4-.1-2.1-.4Z"/></svg> TikTok</a>
+        </div>
+        </div>
+        <div class="ep-item">
+        <button class="ep" type="button" data-vid="assets/video/sahahly/ep1.mp4" data-ep="Episode 1" data-title="5 freestyle faults">
+          <span class="ep-cover">
+            <img src="assets/img/sahahly/ep1.jpg" width="720" height="1280" alt="Episode one: 5 freestyle faults" loading="lazy">
+            <span class="ep-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+            <span class="ep-len" dir="ltr">1:03</span>
+          </span>
+          <span class="ep-body">
+            <span class="ep-num">Episode 1</span>
+            <span class="ep-title">5 freestyle faults</span>
+            <span class="ep-desc">Five faults that waste your energy, and the fix for each.</span>
+          </span>
+        </button>
+        <div class="ep-links">
+          <button class="ep-link ep-link-play" type="button" data-vid="assets/video/sahahly/ep1.mp4" data-ep="Episode 1" data-title="5 freestyle faults"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg> Play here</button>
+          <a class="ep-link" href="https://www.instagram.com/reel/DhNJXPAxOHe/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg> Instagram</a>
+          <a class="ep-link" href="https://www.tiktok.com/@serag_ghaitah/video/7721682935966895381" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8a5.4 5.4 0 0 1-3.4-1.2v9.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v2.9a2.7 2.7 0 1 0 1.9 2.6V2h2.9a5.4 5.4 0 0 0 5.4 5.1v2.9c-.7 0-1.4-.1-2.1-.4Z"/></svg> TikTok</a>
+        </div>
+        </div>
+        <div class="ep-item">
+        <button class="ep" type="button" data-vid="assets/video/sahahly/ep2.mp4" data-ep="Episode 2" data-title="Swallowing water when you breathe?">
+          <span class="ep-cover">
+            <img src="assets/img/sahahly/ep2.jpg" width="720" height="1280" alt="Episode two: swallowing water when you breathe?" loading="lazy">
+            <span class="ep-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+            <span class="ep-len" dir="ltr">0:55</span>
+          </span>
+          <span class="ep-body">
+            <span class="ep-num">Episode 2</span>
+            <span class="ep-title">Swallowing water when you breathe?</span>
+            <span class="ep-desc">Faults in side breathing, and the fix.</span>
+          </span>
+        </button>
+        <div class="ep-links">
+          <button class="ep-link ep-link-play" type="button" data-vid="assets/video/sahahly/ep2.mp4" data-ep="Episode 2" data-title="Swallowing water when you breathe?"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg> Play here</button>
+          <a class="ep-link" href="https://www.instagram.com/reel/DhP7PZKRglo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg> Instagram</a>
+          <a class="ep-link" href="https://www.tiktok.com/@serag_ghaitah/video/7722087393150373141" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8a5.4 5.4 0 0 1-3.4-1.2v9.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v2.9a2.7 2.7 0 1 0 1.9 2.6V2h2.9a5.4 5.4 0 0 0 5.4 5.1v2.9c-.7 0-1.4-.1-2.1-.4Z"/></svg> TikTok</a>
+        </div>
+        </div>
+        <div class="ep-item">
+        <button class="ep" type="button" data-vid="assets/video/sahahly/ep3.mp4" data-ep="Episode 3" data-title="4 kick faults">
+          <span class="ep-cover">
+            <img src="assets/img/sahahly/ep3-cover.jpg" width="720" height="1280" alt="Episode three: 4 kick faults" loading="lazy">
+            <span class="ep-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+            <span class="ep-len" dir="ltr">1:04</span>
+          </span>
+          <span class="ep-body">
+            <span class="ep-num">Episode 3</span>
+            <span class="ep-title">4 kick faults</span>
+            <span class="ep-desc">Four faults in the kick, and the fix for each.</span>
+          </span>
+        </button>
+        <div class="ep-links">
+          <button class="ep-link ep-link-play" type="button" data-vid="assets/video/sahahly/ep3.mp4" data-ep="Episode 3" data-title="4 kick faults"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg> Play here</button>
+          <a class="ep-link" href="https://www.instagram.com/serag_ghaitah/reel/DhTUYyARaKS/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg> Instagram</a>
+          <a class="ep-link" href="https://www.tiktok.com/@serag_ghaitah/video/7722577866428321045" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8a5.4 5.4 0 0 1-3.4-1.2v9.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v2.9a2.7 2.7 0 1 0 1.9 2.6V2h2.9a5.4 5.4 0 0 0 5.4 5.1v2.9c-.7 0-1.4-.1-2.1-.4Z"/></svg> TikTok</a>
+        </div>
+        </div>
+        </div>
+      </section>
+
+      <section class="stroke" id="back" aria-labelledby="back-t">
+        <div class="stroke-head">
+          <h3 id="back-t">Backstroke</h3>
+          <span class="stroke-tag soon">Coming soon</span>
+        </div>
+      <div class="ep-empty">
+        <span>As soon as an episode is out, you'll find it here.</span>
+      </div>
+      <!--
+        ══════ New episode template ══════
+        Copy this block, put it above this line, and change: the reel link, the cover image, the episode number, the title and the description.
+
+        <a class="ep" href="REEL_URL" target="_blank" rel="noopener">
+          <span class="ep-cover">
+            <img src="assets/img/sahahly/back-1.jpg" width="720" height="1280" alt="New episode" loading="lazy">
+            <span class="ep-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+          </span>
+          <span class="ep-body">
+            <span class="ep-num">Episode 1</span>
+            <span class="ep-title">Episode title</span>
+            <span class="ep-desc">One line describing the episode.</span>
+            <span class="ep-cta">Watch the episode
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+            </span>
+          </span>
+        </a>
+      -->
+      </section>
+
+      <section class="stroke" id="breast" aria-labelledby="breast-t">
+        <div class="stroke-head">
+          <h3 id="breast-t">Breaststroke</h3>
+          <span class="stroke-tag soon">Coming soon</span>
+        </div>
+      <div class="ep-empty">
+        <span>As soon as an episode is out, you'll find it here.</span>
+      </div>
+      <!--
+        ══════ New episode template ══════
+        Copy this block, put it above this line, and change: the reel link, the cover image, the episode number, the title and the description.
+
+        <a class="ep" href="REEL_URL" target="_blank" rel="noopener">
+          <span class="ep-cover">
+            <img src="assets/img/sahahly/breast-1.jpg" width="720" height="1280" alt="New episode" loading="lazy">
+            <span class="ep-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+          </span>
+          <span class="ep-body">
+            <span class="ep-num">Episode 1</span>
+            <span class="ep-title">Episode title</span>
+            <span class="ep-desc">One line describing the episode.</span>
+            <span class="ep-cta">Watch the episode
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+            </span>
+          </span>
+        </a>
+      -->
+      </section>
+
+      <section class="stroke" id="fly" aria-labelledby="fly-t">
+        <div class="stroke-head">
+          <h3 id="fly-t">Butterfly</h3>
+          <span class="stroke-tag soon">Coming soon</span>
+        </div>
+      <div class="ep-empty">
+        <span>As soon as an episode is out, you'll find it here.</span>
+      </div>
+      <!--
+        ══════ New episode template ══════
+        Copy this block, put it above this line, and change: the reel link, the cover image, the episode number, the title and the description.
+
+        <a class="ep" href="REEL_URL" target="_blank" rel="noopener">
+          <span class="ep-cover">
+            <img src="assets/img/sahahly/fly-1.jpg" width="720" height="1280" alt="New episode" loading="lazy">
+            <span class="ep-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+          </span>
+          <span class="ep-body">
+            <span class="ep-num">Episode 1</span>
+            <span class="ep-title">Episode title</span>
+            <span class="ep-desc">One line describing the episode.</span>
+            <span class="ep-cta">Watch the episode
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+            </span>
+          </span>
+        </a>
+      -->
+      </section>
+    </section>
+    <!-- ══════════════════ Khattitli ══════════════════ -->
+    <section class="series-block" id="khattitli" aria-labelledby="khattitli-t">
+      <div class="series-head">
+        <h2 id="khattitli-t">Khattitli</h2>
+        <span class="stroke-tag soon">Coming soon</span>
+      </div>
+      <div class="ep-empty">
+        <span>As soon as an episode is out, you'll find it here.</span>
+      </div>
+      <!--
+        ══════ New episode template ══════
+        Copy this block, put it above this line, and change: the reel link, the cover image, the episode number, the title and the description.
+
+        <a class="ep" href="REEL_URL" target="_blank" rel="noopener">
+          <span class="ep-cover">
+            <img src="assets/img/sahahly/khattitli-1.jpg" width="720" height="1280" alt="New episode" loading="lazy">
+            <span class="ep-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+          </span>
+          <span class="ep-body">
+            <span class="ep-num">Episode 1</span>
+            <span class="ep-title">Episode title</span>
+            <span class="ep-desc">One line describing the episode.</span>
+            <span class="ep-cta">Watch the episode
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+            </span>
+          </span>
+        </a>
+      -->
+    </section>
+    <!-- ══════════════════ Darrebni ══════════════════ -->
+    <section class="series-block" id="darrebni" aria-labelledby="darrebni-t">
+      <div class="series-head">
+        <h2 id="darrebni-t">Darrebni</h2>
+        <span class="stroke-tag soon">Coming soon</span>
+      </div>
+      <div class="ep-empty">
+        <span>As soon as an episode is out, you'll find it here.</span>
+      </div>
+      <!--
+        ══════ New episode template ══════
+        Copy this block, put it above this line, and change: the reel link, the cover image, the episode number, the title and the description.
+
+        <a class="ep" href="REEL_URL" target="_blank" rel="noopener">
+          <span class="ep-cover">
+            <img src="assets/img/sahahly/darrebni-1.jpg" width="720" height="1280" alt="New episode" loading="lazy">
+            <span class="ep-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+          </span>
+          <span class="ep-body">
+            <span class="ep-num">Episode 1</span>
+            <span class="ep-title">Episode title</span>
+            <span class="ep-desc">One line describing the episode.</span>
+            <span class="ep-cta">Watch the episode
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+            </span>
+          </span>
+        </a>
+      -->
+    </section>
+    <!-- ══════════════════ Allemni ══════════════════ -->
+    <section class="series-block" id="allemni" aria-labelledby="allemni-t">
+      <div class="series-head">
+        <h2 id="allemni-t">Allemni</h2>
+        <span class="stroke-tag soon">Coming soon</span>
+      </div>
+      <div class="ep-empty">
+        <span>As soon as an episode is out, you'll find it here.</span>
+      </div>
+      <!--
+        ══════ New episode template ══════
+        Copy this block, put it above this line, and change: the reel link, the cover image, the episode number, the title and the description.
+
+        <a class="ep" href="REEL_URL" target="_blank" rel="noopener">
+          <span class="ep-cover">
+            <img src="assets/img/sahahly/allemni-1.jpg" width="720" height="1280" alt="New episode" loading="lazy">
+            <span class="ep-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+          </span>
+          <span class="ep-body">
+            <span class="ep-num">Episode 1</span>
+            <span class="ep-title">Episode title</span>
+            <span class="ep-desc">One line describing the episode.</span>
+            <span class="ep-cta">Watch the episode
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+            </span>
+          </span>
+        </a>
+      -->
+    </section>
+    <!-- ══════════════════ Tips ══════════════════ -->
+    <section class="series-block" id="nassaih" aria-labelledby="nassaih-t">
+      <div class="series-head">
+        <h2 id="nassaih-t">Tips</h2>
+        <span class="stroke-tag soon">Coming soon</span>
+      </div>
+      <div class="ep-empty">
+        <span>As soon as an episode is out, you'll find it here.</span>
+      </div>
+      <!--
+        ══════ New episode template ══════
+        Copy this block, put it above this line, and change: the reel link, the cover image, the episode number, the title and the description.
+
+        <a class="ep" href="REEL_URL" target="_blank" rel="noopener">
+          <span class="ep-cover">
+            <img src="assets/img/sahahly/nassaih-1.jpg" width="720" height="1280" alt="New episode" loading="lazy">
+            <span class="ep-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+          </span>
+          <span class="ep-body">
+            <span class="ep-num">Episode 1</span>
+            <span class="ep-title">Episode title</span>
+            <span class="ep-desc">One line describing the episode.</span>
+            <span class="ep-cta">Watch the episode
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+            </span>
+          </span>
+        </a>
+      -->
+    </section>
+  </section>
+
+  <section class="follow">
+    <p>A new episode drops, and it lands here straight away.</p>
+    <a class="btn-gold" href="https://www.instagram.com/serag_ghaitah/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+      Follow me on Instagram
+    </a>
+    <span class="handle">@serag_ghaitah</span>
+  </section>
+
+  <footer class="foot">
+    <p class="who">Captain Serag</p>
+    <a href="https://seragsayed.github.io/captain-serag/en.html">Official site and booking</a>
+  </footer>
+</main>
+
+
+<div class="sp" id="sp" hidden role="dialog" aria-modal="true" aria-label="Watch the episode">
+  <video id="sp-video" controls playsinline preload="metadata" controlslist="nodownload" aria-label="Episode video"></video>
+  <div class="sp-cap" id="sp-cap"></div>
+  <button class="sp-btn sp-prev" id="sp-prev" type="button" aria-label="Previous episode">‹</button>
+  <button class="sp-btn sp-next" id="sp-next" type="button" aria-label="Next episode">›</button>
+  <button class="sp-btn sp-close" id="sp-close" type="button" aria-label="Close">&times;</button>
+</div>
+<script>
+(function(){
+  var sp=document.getElementById('sp'), v=document.getElementById('sp-video'),
+      cap=document.getElementById('sp-cap'), closeBtn=document.getElementById('sp-close'),
+      prevBtn=document.getElementById('sp-prev'), nextBtn=document.getElementById('sp-next');
+  if(!sp||!v) return;
+  var cards=[], idx=0;
+  function collect(){ cards=[].slice.call(document.querySelectorAll('.ep[data-vid]')); }
+  function lock(on){ document.documentElement.style.overflow = on ? 'hidden' : '';
+    document.body.style.overflow = on ? 'hidden' : ''; }
+  function load(i){
+    if(!cards.length) return;
+    idx=(i+cards.length)%cards.length;
+    var b=cards[idx], im=b.querySelector('img');
+    if(im) v.poster=im.currentSrc||im.src;
+    v.src=b.getAttribute('data-vid');
+    cap.textContent=b.getAttribute('data-ep')+' — '+b.getAttribute('data-title');
+    var p=v.play(); if(p&&p.catch) p.catch(function(){});
+  }
+  function indexOf(b){
+    var vid=b.getAttribute('data-vid'), i;
+    for(i=0;i<cards.length;i++){ if(cards[i].getAttribute('data-vid')===vid) return i; }
+    return -1;
+  }
+  function open(b){ collect(); var i=indexOf(b);
+    sp.hidden=false; lock(true); load(i<0?0:i); closeBtn.focus({preventScroll:true}); }
+  function close(){ sp.hidden=true; try{v.pause();}catch(e){} v.removeAttribute('src');
+    try{v.load();}catch(e){} lock(false); }
+  document.addEventListener('click',function(e){
+    var b=e.target && e.target.closest ? e.target.closest('button[data-vid]') : null;
+    if(b){ e.preventDefault(); open(b); }
+  });
+  closeBtn.addEventListener('click',close);
+  prevBtn.addEventListener('click',function(){ load(idx-1); });
+  nextBtn.addEventListener('click',function(){ load(idx+1); });
+  sp.addEventListener('click',function(e){ if(e.target===sp) close(); });
+  document.addEventListener('keydown',function(e){
+    if(sp.hidden) return;
+    if(e.key==='Escape') close();
+    else if(e.key==='ArrowLeft') load(idx+1);
+    else if(e.key==='ArrowRight') load(idx-1);
+  });
+})();
+</script>
+</body>
+</html>
