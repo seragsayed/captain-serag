@@ -550,6 +550,10 @@ h2{
 .footer-links{display:flex;flex-wrap:wrap;gap:20px;font-size:.88rem;color:rgba(255,255,255,.62)}
 .footer-links a:hover{color:#fff}
 .footer small{color:rgba(255,255,255,.4);font-size:.8rem}
+@media (max-width:640px){
+  /* keep the last footer line and its links clear of the floating chat + WhatsApp buttons */
+  .footer{padding-bottom:104px}
+}
 
 /* ---------- floating whatsapp ---------- */
 .fab{
