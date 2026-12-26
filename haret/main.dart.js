@@ -108546,7 +108546,7 @@ d=B.e.ga8((f==null?"\u0633\u0628\u0627\u062d":f).split("@"))}i=d
 f=k.a
 c=k.a.c.a.b
 if(c==null)c=""
-j=new A.dq(f.c.a.a,i,c,"swimmer",null,null,"approved",new A.c8(Date.now(),0,!1),null,null)
+j=new A.dq(f.c.a.a,i,c,"swimmer",null,null,"pending",new A.c8(Date.now(),0,!1),null,null)
 f=$.aW
 e=(f==null?$.aW=$.cw():f).cE("[DEFAULT]")
 A.bB(e,$.cn(),!0)
