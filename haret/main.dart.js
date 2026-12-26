@@ -36701,7 +36701,7 @@ $iWg:1}
 A.aQd.prototype={
 $1(a){var s=A.e8().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"canvaskit/":s)+a},
+return(s==null?"https://www.gstatic.com/flutter-canvaskit/9cd60c2018612c4602571f959abc20236181c996/":s)+a},
 $S:103}
 A.SM.prototype={
 m(){if(this.b)return
@@ -57498,7 +57498,7 @@ $1(a){var s=a.b,r=s==null,q=r?a.a:s
 if(B.e.u(this.b,q))return A.eb(null,t.z)
 q=a.a
 if(r)s=q
-return this.a.H4("firebasejs/"+this.c+"/firebase-"+q+".js","firebase_"+s)},
+return this.a.H4("https://www.gstatic.com/firebasejs/"+this.c+"/firebase-"+q+".js","firebase_"+s)},
 $S:159}
 A.aio.prototype={
 $0(){return v.G.firebase_core.SDK_VERSION},
