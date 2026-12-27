@@ -1,7 +1,7 @@
 'use strict';
 
 // إصدار البيلد — بيتغيّر مع كل بناء (بيتكتب من سكربت البناء)
-const SW_VERSION = '1798389039';
+const SW_VERSION = '1798389432';
 const CACHE_STATIC = `haret-static-${SW_VERSION}`;
 
 // الملفات اللي الكود بيتغيّر فيها — دايماً من الشبكة الأول (network-first)
