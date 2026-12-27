@@ -72,8 +72,6 @@
     }
   </style>
 
-  </style>
-
   <!-- تحميل الخطوط المضمّنة قبل ما التطبيق يرسم — يمنع مربعات فاضية مكان العربي -->
   <link rel="preload" as="font" type="font/ttf"
         href="assets/assets/fonts/IBMPlexSansArabic-Regular.ttf" crossorigin>
@@ -104,25 +102,36 @@
         setTimeout(function () { if (boot) { boot.style.display = 'none'; } }, 400);
       }
 
+      // شاشة التحميل بتختفي **بس** لما أول فريم يتعرض فعليًا.
+      // قبل كده كان فيه شرط إضافي على وجود flt-glass-pane بعد 2500ms — والعنصر
+      // ده موجود حتى لو التطبيق وقع، فالشاشة كانت بتختفي وتسيب صفحة رمادية
+      // ساكتة من غير رسالة ولا زرار.
       window.addEventListener('flutter-first-frame', hide);
-      // شبكة أمان: لو التطبيق رسم من غير الحدث
-      setTimeout(function () {
-        if (document.querySelector('flt-glass-pane') || document.querySelector('flutter-view')) {
-          hide();
-        }
-      }, 2500);
 
-      // لو ما فتحش في 10 ثواني: زرار إعادة تحميل
+      function showRetry(message) {
+        if (!boot) { return; }
+        boot.classList.remove('hidden');
+        boot.style.display = 'flex';
+        var spinner = document.getElementById('haret-spinner');
+        if (spinner) { spinner.style.display = 'none'; }
+        var text = document.getElementById('haret-boot-text');
+        if (text) { text.textContent = message; }
+        if (retry) { retry.style.display = 'inline-block'; }
+        if (hint) { hint.style.display = 'block'; }
+      }
+
+      // لو ما فتحش في 10 ثواني: زرار إعادة تحميل — بيظهر مهما كان الحال
       setTimeout(function () {
-        if (!done && retry) {
-          retry.style.display = 'inline-block';
-          hint.style.display = 'block';
-          var spinner = document.getElementById('haret-spinner');
-          if (spinner) { spinner.style.display = 'none'; }
-          var text = document.getElementById('haret-boot-text');
-          if (text) { text.textContent = 'التطبيق بيتحمّل أبطأ من المعتاد.'; }
+        if (!done) {
+          showRetry('التطبيق بيتحمّل أبطأ من المعتاد.');
         }
       }, 10000);
+
+      // أي استثناء غير متوقع قبل أول فريم = التطبيق مش هيفتح. نورّي رسالة
+      // وزرار بدل الصفحة الرمادية الساكتة.
+      window.addEventListener('error', function () {
+        if (!done) { showRetry('حصل خطأ والتطبيق مش قادر يفتح.'); }
+      });
 
       // service worker: نسخة جديدة بتاخد التحكم → reload مرة واحدة بس
       if ('serviceWorker' in navigator) {
