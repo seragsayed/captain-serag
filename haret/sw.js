@@ -1,12 +1,20 @@
 'use strict';
 
 // إصدار البيلد — بيتغيّر مع كل بناء (بيتكتب من سكربت البناء)
-const SW_VERSION = '1798421552';
+const SW_VERSION = '1798421908';
 const CACHE_STATIC = `haret-static-${SW_VERSION}`;
 
-// لو الكود موجود في الكاش: نستنى الشبكة ٤ ثواني بس وبعدها نرجع للكاش.
+// لو الكود موجود في الكاش: نستنى الشبكة ٤ ثواني وبعدها نرجع للكاش.
 // لو مش موجود في الكاش: مفيش timeout خالص — نستنى الشبكة للنهاية.
 const CODE_TIMEOUT_MS = 4000;
+
+// اللي بنجهّزه بعد أول فريم عشان الأوفلاين يشتغل من أول زيارة
+const PRECACHE_PATHS = [
+  'main.dart.js',
+  'flutter_bootstrap.js',
+  'canvaskit/chromium/canvaskit.wasm',
+  'canvaskit/canvaskit.wasm',
+];
 
 // ملفات الكود + CanvasKit — دايماً من الشبكة الأول
 function isCodeRequest(path) {
@@ -24,18 +32,44 @@ function isCodeRequest(path) {
   );
 }
 
-self.addEventListener('install', (event) => {
-  self.skipWaiting();
+// مفيش skipWaiting هنا بقصد: النسخة الجديدة تستنى، والصفحة بتوري
+// زرار «نسخة جديدة» بدل ما تعمل reload لوحدها في نص التحميل الأول.
+self.addEventListener('install', () => {});
+
+self.addEventListener('message', (event) => {
+  const data = event.data || {};
+  if (data.type === 'skipWaiting') {
+    self.skipWaiting();
+    return;
+  }
+  if (data.type === 'precache') {
+    event.waitUntil(precache());
+  }
 });
+
+async function precache() {
+  const cache = await caches.open(CACHE_STATIC);
+  await Promise.all(
+    PRECACHE_PATHS.map(async (path) => {
+      const url = new URL(path, self.registration.scope).toString();
+      try {
+        const response = await fetch(url, { cache: 'reload' });
+        if (response && response.status === 200) {
+          await cache.put(url, response);
+        }
+      } catch (e) {
+        // الشبكة مش متاحة — الكاش هيتكمّل في زيارة تانية
+      }
+    })
+  );
+}
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
       const keys = await caches.keys();
       await Promise.all(
-        keys
-          .filter((k) => k !== CACHE_STATIC)
-          .map((k) => caches.delete(k))
+        keys.filter((k) => k !== CACHE_STATIC).map((k) => caches.delete(k))
       );
       await self.clients.claim();
     })()
@@ -70,7 +104,6 @@ async function networkFirst(request) {
   const cache = await caches.open(CACHE_STATIC);
   const cached = await cache.match(request);
 
-  // مفيش نسخة في الكاش → استنى الشبكة للنهاية (مفيش timeout)
   if (!cached) {
     const response = await fetch(request);
     if (response && response.status === 200) {
@@ -84,10 +117,7 @@ async function networkFirst(request) {
     const response = await Promise.race([
       fetch(request, { cache: 'no-store' }),
       new Promise((_resolve, reject) => {
-        timer = setTimeout(
-          () => reject(new Error('timeout')),
-          CODE_TIMEOUT_MS
-        );
+        timer = setTimeout(() => reject(new Error('timeout')), CODE_TIMEOUT_MS);
       }),
     ]);
     clearTimeout(timer);

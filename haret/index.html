@@ -70,6 +70,14 @@
       display: none; margin-top: 10px; font-size: 11.5px;
       color: rgba(255,255,255,.75); text-align: center; max-width: 260px; line-height: 1.7;
     }
+    #haret-update {
+      display: none; position: fixed; z-index: 10000;
+      inset-inline: 12px; bottom: 14px; margin: auto;
+      max-width: 420px; padding: 12px 16px; border: 0; border-radius: 14px;
+      background: #0077B6; color: #fff; font-family: inherit;
+      font-size: 13.5px; font-weight: 700; cursor: pointer;
+      box-shadow: 0 6px 18px rgba(0,0,0,.25);
+    }
   </style>
 
   <!-- تحميل الخطوط المضمّنة قبل ما التطبيق يرسم — يمنع مربعات فاضية مكان العربي -->
@@ -93,6 +101,7 @@
     <button id="haret-retry" type="button" onclick="location.reload()">إعادة تحميل</button>
     <div id="haret-hint">لو المشكلة فضلت، اقفل الصفحة وافتحها من جديد.</div>
   </div>
+  <button id="haret-update" type="button">نسخة جديدة متاحة — اضغط للتحديث</button>
   <script>
     (function () {
       var boot = document.getElementById('haret-boot');
@@ -103,6 +112,7 @@
       function hide() {
         if (done) { return; }
         done = true;
+        try { startServiceWorker(); } catch (e) {}
         if (boot) { boot.classList.add('hidden'); }
         setTimeout(function () { if (boot) { boot.style.display = 'none'; } }, 400);
       }
@@ -138,14 +148,58 @@
         if (!done) { showRetry('حصل خطأ والتطبيق مش قادر يفتح.'); }
       });
 
-      // service worker واحد بس: sw.js بتاعنا.
-      // مفيش reload تلقائي على controllerchange — كان بيقطع تحميل CanvasKit
-      // في أول زيارة. الكود بقى network-first فالنسخة الجديدة بتوصل لوحدها.
-      if ('serviceWorker' in navigator) {
-        window.addEventListener('load', function () {
-          navigator.serviceWorker.register('sw.js', { scope: './' }).then(function (reg) {
-            reg.update();
-          }).catch(function () {});
+      // الـservice worker بيتسجل **بعد أول فريم** — التسجيل بدري + claim
+      // كان بيقطع تحميل CanvasKit في نص أول زيارة.
+      var updateBtn = document.getElementById('haret-update');
+      var updateReady = false;
+      var userAskedUpdate = false;
+
+      function askUpdate() {
+        userAskedUpdate = true;
+        if (updateBtn) { updateBtn.textContent = 'بيتحدّث…'; }
+        navigator.serviceWorker.getRegistration().then(function (reg) {
+          if (reg && reg.waiting) {
+            reg.waiting.postMessage({ type: 'skipWaiting' });
+          }
+        });
+      }
+
+      if (updateBtn) {
+        updateBtn.addEventListener('click', askUpdate);
+      }
+
+      function showUpdate() {
+        if (!updateBtn || updateReady) { return; }
+        updateReady = true;
+        updateBtn.style.display = 'block';
+      }
+
+      function startServiceWorker() {
+        if (!('serviceWorker' in navigator)) { return; }
+        navigator.serviceWorker.register('sw.js', { scope: './' }).then(function (reg) {
+          if (reg.waiting) { showUpdate(); }
+          reg.addEventListener('updatefound', function () {
+            var sw = reg.installing;
+            if (!sw) { return; }
+            sw.addEventListener('statechange', function () {
+              if (sw.state === 'installed' && navigator.serviceWorker.controller) {
+                showUpdate();
+              }
+            });
+          });
+          reg.update();
+          // جهّز ملفات الأوفلاين بعد أول فريم
+          var target = reg.active || navigator.serviceWorker.controller;
+          if (target) {
+            target.postMessage({ type: 'precache' });
+          }
+        }).catch(function () {});
+
+        // reload مرة واحدة بس، ولما المستخدم هو اللي يطلب التحديث
+        navigator.serviceWorker.addEventListener('controllerchange', function () {
+          if (userAskedUpdate) {
+            window.location.reload();
+          }
         });
       }
     })();
