@@ -80,6 +80,11 @@
 
   <title>حارة</title>
   <link rel="manifest" href="manifest.json">
+
+  <!-- تحميل مسبق للكود الثقيل قبل ما الـbootstrap يطلبه -->
+  <link rel="preload" as="script" href="main.dart.js">
+  <link rel="preload" as="fetch" crossorigin="anonymous"
+        href="canvaskit/chromium/canvaskit.wasm">
 </head>
 <body>
   <div id="haret-boot">
@@ -133,17 +138,14 @@
         if (!done) { showRetry('حصل خطأ والتطبيق مش قادر يفتح.'); }
       });
 
-      // service worker: نسخة جديدة بتاخد التحكم → reload مرة واحدة بس
+      // service worker واحد بس: sw.js بتاعنا.
+      // مفيش reload تلقائي على controllerchange — كان بيقطع تحميل CanvasKit
+      // في أول زيارة. الكود بقى network-first فالنسخة الجديدة بتوصل لوحدها.
       if ('serviceWorker' in navigator) {
         window.addEventListener('load', function () {
           navigator.serviceWorker.register('sw.js', { scope: './' }).then(function (reg) {
             reg.update();
           }).catch(function () {});
-        });
-        navigator.serviceWorker.addEventListener('controllerchange', function () {
-          if (sessionStorage.getItem('haret-sw-reloaded') === '1') { return; }
-          sessionStorage.setItem('haret-sw-reloaded', '1');
-          window.location.reload();
         });
       }
     })();
